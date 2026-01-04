@@ -1,0 +1,36 @@
+{
+  "canon_version": "1.0",
+  "description": "a shopee-style e-commerce web app for buying and selling motorcycles and parts, with authentication, cart, payments, and admin controls.",
+  "features": [
+    "admin dashboard",
+    "authentication",
+    "categories and filters",
+    "checkout",
+    "order history",
+    "product catalog",
+    "responsive design",
+    "search",
+    "shopping cart",
+    "stripe payment integration",
+    "user accounts"
+  ],
+  "pages": [
+    "admin dashboard",
+    "cart",
+    "categories",
+    "checkout",
+    "home",
+    "product detail",
+    "search",
+    "user profile"
+  ],
+  "project": {
+    "framework": "nextjs",
+    "language": "typescript",
+    "name": "motorshop",
+    "type": "web_app"
+  },
+  "styling": {
+    "framework": "tailwind"
+  }
+}
